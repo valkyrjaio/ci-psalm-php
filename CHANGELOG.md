@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/psalm/compare/v26.3.116...26.x)
+## [Unreleased](https://github.com/valkyrjaio/psalm/compare/v26.3.117...26.x)
+
+## [v26.3.117](https://github.com/valkyrjaio/psalm/compare/v26.3.116...v26.3.117) - 2026-12-25
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-psalm-php/pull/466
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-psalm-php/pull/467
 
 ## [v26.3.116](https://github.com/valkyrjaio/psalm/compare/v26.3.115...v26.3.116) - 2026-12-24
 
