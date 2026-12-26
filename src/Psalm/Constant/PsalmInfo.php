@@ -19,12 +19,12 @@ final class PsalmInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.3.117';
+    public const string VERSION = '26.3.118';
 
     /**
      * The Psalm package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 25 2026 10:27:47 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 26 2026 09:45:12 MST';
 }
